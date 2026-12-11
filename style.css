@@ -1,0 +1,54 @@
+body {
+  background-color:#FAF9F6;
+  font-family: Georgia;
+  color: #40363B;
+  margin: 30px;
+}
+
+.my-work {
+  background-color:#E8DFF5;
+  border-radius: 20px;
+  padding: 15px;
+  margin: 20px;
+  
+}
+
+.work-card {
+  background-color:#FFFCF5;
+  border: 2px solid #D8BFD8;
+  border-radius: 15px;
+  box-shadow: 2px 4px 8px #D8BFD8;
+  margin: 20px;
+  padding: 25px;
+  
+}
+
+h1 {
+  color: #69465D;
+  text-align: center;
+  font-size: 37px;
+  
+}
+
+h2 {
+  color: #69465D;
+  text-align: center;
+  font-size: 25px;
+}
+
+p{
+  color: #40363B;
+  font-size: 15px;
+
+}
+
+a{
+  color:#842E40;
+  text-decoration: underline;
+  font-weight: bold;
+  
+}
+
+img{
+  border-radius: 8px;
+}
